@@ -2,12 +2,10 @@ import os
 import pickle
 import streamlit as st
 from train import clean_text, predict_comment, MODEL_PATH, VECTORIZER_PATH
-
 st.set_page_config(
     page_title="ToxiGuard — Comment Analyser",
     layout="centered",
 )
-
 st.markdown(
     """
     <style>

@@ -16,6 +16,19 @@ toxic_comment_detector/
 ├── model.pkl          # ← generated after training
 └── vectorizer.pkl     # ← generated after training
 ```
+
+##  Tech Stack
+- Python
+- Streamlit
+- Scikit-learn
+- TF-IDF
+- Naive Bayes
+
+## Run Locally
+```bash
+pip install -r requirements.txt
+streamlit run app.p
+
 ## 📦 Dataset
 
 Download **`train.csv`** from the Jigsaw Toxic Comment Classification Challenge on Kaggle:
